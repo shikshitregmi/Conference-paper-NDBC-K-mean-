@@ -1,0 +1,42 @@
+=================================================================
+  GENERATING FINAL POSTER FIGURES (white bg, 300 dpi, correct names)
+=================================================================
+  ✓ Data prepared and clustering complete
+
+  Generating Figure 1: Clean vs Messy Preview...
+     ✓ fig1_clean_vs_messy.png
+  Generating Figure 3: Missing Value Heatmap...
+     ✓ fig3_missing_heatmap.png
+  Generating Figure 4: Feature Distributions...
+     ✓ fig4_feature_distributions.png
+  Generating Figure 5a–5d: Per‑Condition Cluster Scatter...
+     ✓ fig5a_scatter_cond_A.png
+     ✓ fig5b_scatter_cond_B.png
+     ✓ fig5c_scatter_cond_C.png
+     ✓ fig5d_scatter_cond_D.png
+  Generating Figure 6: Metric Comparison Bar Chart...
+     ✓ fig6_metrics_bar.png
+  Generating Figure 7: Silhouette Analysis...
+     ✓ fig7_silhouette_analysis.png
+
+=================================================================
+  ALL FIGURES SAVED (exact filenames, white bg, 300 DPI)
+=================================================================
+
+  fig1_clean_vs_messy.png          → §1 Introduction
+  fig3_missing_heatmap.png         → §2.2 Simulation
+  fig4_feature_distributions.png   → §2.4 Clustering
+  fig5a_scatter_cond_A.png         → §3.1 Performance
+  fig5b_scatter_cond_B.png         → §3.1 Performance
+  fig5c_scatter_cond_C.png         → §3.1 Performance
+  fig5d_scatter_cond_D.png         → §3.1 Performance
+  fig6_metrics_bar.png             → §3.1 Performance
+  fig7_silhouette_analysis.png     → §3.1 Performance
+
+  Scores Summary:
+  Condition                      Silhouette    Davies-Bouldin
+  ──────────────────────────────────────────────────────────
+  A: Drop + No Scale                  0.565             0.644  ← BEST
+  B: Impute + No Scale                0.479             0.775
+  C: Drop + Scaled                    0.521             0.728
+  D: Impute + Scaled                  0.457             0.833
